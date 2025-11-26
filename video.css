@@ -1,0 +1,81 @@
+.thumbnailpic {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.avideo {
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.stats {
+    display: block;
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+    font-weight: 250;
+    font-weight: bolder;
+}
+
+
+.profilepic {
+    border-radius: 25px;
+    width: 36px;
+}
+
+.title {
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 14px;
+    margin-bottom: 10px;
+}
+
+.vidinfogrid {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.thumbnailrow {
+    margin-bottom: 8px;
+    position: relative;
+}
+
+#channelname {
+    margin-bottom: 4px;
+}
+
+.videogrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 40px;
+    column-gap: 16px;
+    position: relative;
+}
+
+@media(max-width:1138px) {
+    .videogrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width : 712px) {
+    .videogrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.time {
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    border-radius: 2px;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+}
